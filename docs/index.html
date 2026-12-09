@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Discover applications and experiments in the FZM ecosystem.">
+<title>FZM Apps — Your digital playground</title>
+<link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+<script>try{const t=localStorage.getItem('fzm-theme');if(['light','dark'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="./"><img src="./assets/logo.svg" alt="" width="38" height="38"><span>fzm<span class="accent">.app</span></span></a><div class="nav-actions"><a class="source" href="https://github.com/faiz-muttaqin/fzm-app">GitHub <span aria-hidden="true">↗</span></a><button class="icon-button" id="theme" type="button" aria-label="Change color theme"></button></div></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="heading"><div class="hero-copy"><p class="eyebrow"><span></span> THE FZM ECOSYSTEM</p><h1 id="heading">Find your next<br><em>favorite tool.</em></h1><p>One home for useful apps, little experiments, and everything in between.</p></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="float tile-one">✦</div><div class="float tile-two">&lt;/&gt;</div><div class="float tile-three">↗</div><div class="float tile-four">◈</div><img class="hero-logo" src="./assets/logo.svg" alt=""></div></section>
+<section aria-labelledby="directory"><div class="section-title"><div><p class="eyebrow">DISCOVER</p><h2 id="directory">Explore apps</h2></div><span id="count" aria-live="polite"></span></div>
+<div class="toolbar"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search apps</span><input id="search" type="search" placeholder="Search apps or domains…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><div class="filters" id="filters" role="group" aria-label="Categories"></div></div>
+<div id="apps" class="grid" aria-busy="true"><p class="empty">Loading apps…</p></div><p id="notice" class="notice">Planned entries are concepts, not published services. Availability is curated, not a real-time uptime check.</p><noscript><p>JavaScript is needed to load the app catalog.</p></noscript></section>
+<footer><span>© <span id="year">2026</span> FZM Apps</span><span>Independent projects · Built for the web</span><a href="https://github.com/faiz-muttaqin/fzm-app">View source ↗</a></footer>
+</main>
+</body></html>
