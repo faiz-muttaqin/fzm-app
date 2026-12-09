@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tools",
+    "name": "FZM Tools",
+    "description": "A collection of simple utilities for everyday tasks.",
+    "category": "Utilities",
+    "url": "https://tools.fzm.app",
+    "thumbnail": "",
+    "icon": "tool",
+    "status": "planned",
+    "tags": [
+      "utilities",
+      "productivity"
+    ]
+  },
+  {
+    "id": "games",
+    "name": "FZM Games",
+    "description": "A home for playful web experiences and experiments.",
+    "category": "Games",
+    "url": "https://games.fzm.app",
+    "thumbnail": "",
+    "icon": "game",
+    "status": "planned",
+    "tags": [
+      "games",
+      "web"
+    ]
+  },
+  {
+    "id": "lab",
+    "name": "FZM Lab",
+    "description": "An experimental space for ideas and prototypes.",
+    "category": "Experiments",
+    "url": "https://lab.fzm.app",
+    "thumbnail": "",
+    "icon": "lab",
+    "status": "planned",
+    "tags": [
+      "experiments",
+      "development"
+    ]
+  }
+]
